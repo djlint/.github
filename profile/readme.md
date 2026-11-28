@@ -36,5 +36,7 @@
   <a href="https://djlint.com/demo/">Try Online</a> •
   <a href="https://github.com/djlint/djLint">djLint</a> •
   <a href="https://github.com/djlint/djlint-vscode">VS Code extension</a> •
+  <a href="https://github.com/djlint/djlint-zed">Zed extension</a> •
+  <a href="https://github.com/djlint/agent-plugins">Coding agents</a> •
   <a href="https://djlint.com/docs/integrations/">pre-commit and other integrations</a>
 </h4>
